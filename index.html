@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Šrilanka 2027 · 14 dienas</title>
+<meta name="claude:search" content="Ceļojuma plāns draugiem: 14 dienas Šrilankā martā, ar pārsēšanos Dubaijā. Pa dienām no Negombo līdz Sigirijai, Kandi, Ellai un Mirisai, ar cenām, rezervāciju kalendāru, budžetu un praktiskiem padomiem. Okeāna zila lapa ar maršruta karti un atzīmējamu rezervāciju sarakstu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: lively travel guide for friends, practical and exact – every price and deadline visible.
+   IDEA: same passport-stamp structure as the China site; each stop a stamp on the route, each day a ticket-stub row.
+   PICTURE: map of Sri Lanka in the hero with the route from Negombo through the hills to Mirissa.
+   COLOUR: deep Indian-Ocean teal dominant field, ink, saffron (monk robes, spices) accent. Archivo wide 800 + Archivo. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1416);--ink:light-dark(#14191b,#e9f0ef);--mute:light-dark(#53605f,#a6b4b2);
+--line:light-dark(#dfe7e5,#263133);--red:light-dark(#0b5c63,#2a9aa1);--redink:#fff;--yel:#f2a531;
+--soft:light-dark(#f0f6f5,#152024);--chip:light-dark(#fff1d6,#3a2f18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:20px;line-height:1.2}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<style>
+.hero{background:#0b5c63;color:#fff}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p.lead{font-size:18px;max-width:34em;margin:16px 0 22px;opacity:.95}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.kpi{border-top:2px solid rgba(255,255,255,.55);padding-top:8px}
+.kpi b{display:block;font-size:clamp(24px,3vw,32px);font-stretch:112%;font-weight:800;white-space:nowrap}
+.kpi span{font-size:13px;opacity:.9}
+.map{width:100%;max-width:520px;height:auto;display:block;margin:0 auto}
+.note{font-size:13px;opacity:.9;margin-top:14px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.map{max-width:420px}}
+</style>
+<header class="band hero" id="sakums">
+<div class="wrap">
+<div>
+<h1>Šrilanka 2027: 14 dienas no klinšu cietokšņa līdz okeānam</h1>
+<p class="lead">2.–16. marts. Pāris stundas Dubaijā, Sigirijas klints, ziloņi, vilciens caur tējas kalniem, vaļi un četras naktis ar skatu uz Indijas okeānu.</p>
+<div class="kpis">
+<div class="kpi"><b id="kTotal">~€800</b><span>uz vietas / pers. (bez lidojuma un naktsmītnēm)</span></div>
+<div class="kpi"><b>€732</b><span>lidojums turp-atpakaļ / pers. (flydubai)</span></div>
+<div class="kpi"><b>7. febr.</b><span>svarīgākais termiņš: vilciena biļetes uz Ellu</span></div>
+</div>
+<p class="note">Cenas aptuvenas, pēc 2026. gada datiem, vienam cilvēkam no trim. Kurss €1 ≈ LKR 340 (maināms sadaļā „Budžets”).</p>
+</div>
+<svg class="map" viewBox="0 0 480 580" role="img" aria-label="Maršruta karte: Negombo, Sigirija, Kandi, Ella, Udavalave, Mirisa, Negombo">
+<path d="M108 52 C120 34 146 30 152 40 C175 70 222 92 246 108 C280 140 300 170 318 196 C350 236 384 268 398 300 C414 342 420 382 414 412 C400 450 360 478 330 490 C300 502 262 514 222 526 C190 532 160 522 140 508 C118 488 104 466 98 446 C88 412 82 390 78 360 C74 320 74 290 76 258 C80 220 84 176 88 140 C92 110 96 76 108 52Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
+<g fill="rgba(255,255,255,.5)" font-family="Archivo,sans-serif" font-size="12" font-style="italic"><text x="14" y="300">Indijas</text><text x="14" y="315">okeāns</text></g>
+<g fill="none" stroke="#fff" stroke-linecap="round">
+<path d="M80 362 Q150 300 234 270" stroke-width="3" stroke-dasharray="2 9"/>
+<path d="M234 270 Q236 310 212 352" stroke-width="3" stroke-dasharray="2 9"/>
+<path d="M212 352 Q220 380 236 395" stroke-width="3" stroke-dasharray="2 9"/>
+<path d="M236 395 Q262 386 283 405" stroke="#f2a531" stroke-width="4"/>
+<path d="M283 405 Q276 430 258 455" stroke-width="3" stroke-dasharray="2 9"/>
+<path d="M258 455 Q230 500 181 518" stroke-width="3" stroke-dasharray="2 9"/>
+<path d="M181 518 Q110 460 80 362" stroke-width="2" stroke-dasharray="1 7" opacity=".7"/>
+</g>
+<g fill="rgba(255,255,255,.85)"><path d="M224 262 l4 -18 q6 -4 12 0 l4 18z"/></g>
+<g fill="#f2a531"><path d="M262 444 q8 -14 20 -8 q6 4 4 12 h-4 v8 h-4 v-8 h-6 v8 h-4 v-8 q-6 0 -6 -4z"/></g>
+<g font-family="Archivo,sans-serif" font-weight="800" font-size="15" text-anchor="middle">
+<g transform="translate(80 362) rotate(-4)"><circle r="17" fill="#fff"/><text y="5" fill="#0b5c63">N</text></g>
+<g transform="translate(234 270) rotate(3)"><circle r="17" fill="#fff"/><text y="5" fill="#0b5c63">S</text></g>
+<g transform="translate(212 352) rotate(-3)"><circle r="17" fill="#fff"/><text y="5" fill="#0b5c63">K</text></g>
+<g transform="translate(283 405) rotate(4)"><circle r="17" fill="#fff"/><text y="5" fill="#0b5c63">E</text></g>
+<g transform="translate(181 518) rotate(-4)"><circle r="17" fill="#f2a531"/><text y="5" fill="#14191b">M</text></g>
+</g>
+<g fill="#fff" font-family="Archivo,sans-serif" font-size="15" font-weight="700">
+<text x="16" y="400">Negombo</text><text x="16" y="417" font-size="12" font-weight="500">3. un 15. marts</text>
+<text x="258" y="262">Sigirija</text><text x="258" y="279" font-size="12" font-weight="500">4.–7. marts</text>
+<text x="236" y="336">Kandi</text><text x="236" y="352" font-size="12" font-weight="500">7.–9. marts</text>
+<text x="306" y="402">Ella</text><text x="306" y="419" font-size="12" font-weight="500">9.–11. marts</text>
+<text x="272" y="466" font-size="13">Udavalave</text><text x="272" y="481" font-size="12" font-weight="500">safari 11. martā</text>
+<text x="210" y="566">Mirisa</text><text x="268" y="566" font-size="12" font-weight="500">11.–15. marts · okeāns</text>
+<text x="200" y="412" font-size="12" font-weight="500" fill="#f2a531">vilciens 3 h</text>
+<text x="16" y="28" font-size="12" font-weight="500">Rīga → Dubaija → Kolombo · un atpakaļ</text>
+</g>
+</svg>
+</div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--soft);outline:2px solid var(--red)}
+</style>
+<nav aria-label="Sadaļas"><div class="scroll">
+<a href="#cels">Ceļš</a><a href="#sigirija">Sigirija</a><a href="#kandi">Kandi</a><a href="#ella">Ella</a><a href="#mirisa">Mirisa</a><a href="#majup">Mājup</a><a href="#rezervacijas">Rezervācijas</a><a href="#budzets">Budžets</a><a href="#transports">Šoferis vai taksis</a><a href="#praktiski">Praktiski</a><a href="#jaizlemj">Vēl jāizlemj</a>
+</div></nav>
+
+<style>
+.city{border-bottom:1px solid var(--line)}
+.chead{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.chead .stamp{width:64px;height:64px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:34px;font-weight:800;font-stretch:112%;border-radius:50%;transform:rotate(-4deg);flex:none}
+.chead .stamp.sea{background:var(--yel);color:#14191b}
+.chead .t{display:flex;gap:18px;align-items:center}
+.chead p{margin:6px 0 0;color:var(--mute);max-width:44em}
+.ctotal{font-weight:800;font-stretch:112%;font-size:22px;white-space:nowrap}
+.ctotal small{display:block;font-size:13px;font-weight:500;color:var(--mute);font-stretch:100%}
+.day{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.dd b{display:block;font-size:48px;font-stretch:112%;font-weight:800;line-height:1;color:var(--red)}
+.dd span{font-size:14px;color:var(--mute);font-weight:600}
+.dtop{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline;margin-bottom:10px}
+.dsum{font-weight:700;white-space:nowrap}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:11px 0;border-top:1px dashed var(--line)}
+.it:first-of-type{border-top:0}
+.it .n{font-weight:700}
+.it .x{color:var(--mute);font-size:15px;margin:2px 0 0}
+.it .p{font-weight:700;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.it .p small{display:block;font-weight:500;color:var(--mute)}
+.bk{display:inline-block;background:var(--chip);border-radius:6px;padding:3px 8px;font-size:14px;margin-top:6px}
+.lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.lk a{font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:6px 12px;min-height:36px;display:inline-flex;align-items:center}
+.lk a.buy{background:var(--red);border-color:var(--red);color:#fff}
+.lk a:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.sr{margin:6px 0 0;font-size:14px;border-left:3px solid var(--yel);padding:2px 0 2px 10px}
+.warn{background:var(--chip);border-radius:8px;padding:12px 14px;margin:0 0 18px;font-size:15px}
+@media(max-width:600px){.day{grid-template-columns:minmax(0,1fr);gap:6px}.dd b{font-size:36px;display:inline}.dd span{margin-left:8px}.chead .stamp{width:52px;height:52px;font-size:26px}}
+</style>
+<main id="cities"></main>
+
+<style>
+.cal li{list-style:none;display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.cal ul{padding:0;margin:0}
+.cal input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--red)}
+.cal .w{font-weight:800;color:var(--red);white-space:nowrap}
+.cal li.done{opacity:.5}
+</style>
+<section class="band" id="rezervacijas"><div class="wrap">
+<h2>Rezervāciju kalendārs</h2>
+<p style="color:var(--mute);max-width:44em">Dzīvojam Airbnb. Iepriekš rezervējam tikai pirmo un pēdējās naktsmītnes; pārējās atrodam pa ceļam 1–2 dienas iepriekš. Atzīmē, kas jau izdarīts: atzīmes saglabājas tikai tavā pārlūkā.</p>
+<div class="cal" id="cal"></div>
+</div></section>
+
+<style>
+.bars{display:grid;gap:14px;margin:22px 0}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 90px;gap:12px;align-items:center}
+.bar i{display:block;height:22px;background:var(--red);border-radius:3px}
+.bar b{text-align:right;white-space:nowrap}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+.rate{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.rate input{font:inherit;font-size:16px;width:90px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.rate input:focus-visible{outline:3px solid var(--yel)}
+@media(max-width:600px){.bar{grid-template-columns:96px minmax(0,1fr) 70px;font-size:14px}.kpis{gap:8px}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style>
+<section class="band" id="budzets" style="background:var(--soft)"><div class="wrap">
+<h2>Budžets vienam cilvēkam</h2>
+<p style="color:var(--mute);max-width:44em">Ieejas biļetes, safari, taksis (dalīts uz trim), vilciens, ēdiens, izbraucieni. Neietver lidojumu (€732) un naktsmītnes. Airbnb: ~€15–30 / pers. par nakti, dalot māju, Mirisā ar okeāna skatu vairāk.</p>
+<div class="rate"><label for="rate">Kurss: €1 = LKR</label><input id="rate" type="number" min="250" max="450" step="1" value="340" inputmode="decimal"></div>
+<div class="bars" id="bars"></div>
+<div class="scroll"><table class="stack" id="btab"></table></div>
+</div></section>
+
+<style>
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px}
+.box h3{margin-bottom:8px}.box ul{margin:0;padding-left:20px}.box li{margin:5px 0}
+.vs{display:grid;gap:10px;margin-top:22px}
+.vs .row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);align-items:baseline}
+.vs .row.h{font-weight:800;border-top:0;color:var(--mute);font-size:14px}
+.vs .row b{font-variant-numeric:tabular-nums}
+.vs .tot{font-size:18px}
+@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.vs .row{grid-template-columns:minmax(0,1fr) 84px 84px;font-size:14px}}
+</style>
+<section class="band" id="transports"><div class="wrap">
+<h2>Šoferis vai taksis</h2>
+<p style="color:var(--mute);max-width:44em">Budžetā rēķināts ar taksi katram posmam. Ja uz vietas sapratīsim, ka gribam vienu šoferi uz vairākām dienām, to var norunāt jebkurā vietā. Cenas par visu mašīnu (3 cilvēki + somas), aptuveni.</p>
+<div class="vs" id="vs"></div>
+<div class="grid2" style="margin-top:28px">
+<div class="box"><h3>Šoferis (izlemsim uz vietas)</h3><ul>
+<li>Viens šoferis ar savu mašīnu uz vairākām dienām. ~€60–75 dienā par mikroautobusu, ieskaitot degvielu un šofera ēdienu. Dalot uz trim, ~€20–25 katram.</li>
+<li>Airbnb parasti nav šoferu istabu: viņa nakts ~LKR 2 000–3 000, to iekļaut cenā.</li>
+<li>Apstājas, kur gribam: garšvielu dārzs, tējas fabrika, ūdenskritumi, skatu punkti.</li>
+<li>Vilciena dienā aizved somas uz Ellu, mēs braucam viegli.</li>
+<li>Atrast: Airbnb saimnieki bieži zina šoferus. Saskaņot cenu, km un nodevas iepriekš, rakstiski WhatsApp. Nevest uz „draugu” veikaliem.</li>
+</ul></div>
+<div class="box"><h3>Taksis / PickMe pa posmiem (budžetā)</h3><ul>
+<li><b>Princips:</b> pārvietošanās dienās izbraucam no rīta, atstājam mantas nākamajā Airbnb un tikai tad dodamies izklaidēties.</li>
+<li><b>PickMe</b> un <b>Uber</b> strādā lielākajā daļā valsts; garos posmos cena zināma iepriekš.</li>
+<li>Lētāk kopumā, bet katru reizi jāmeklē mašīna, un kalnos aplikācijās mašīnu ir maz.</li>
+<li>Uz vietas īsiem braucieniem tuktuks: vienmēr norunā cenu pirms braukšanas vai lieto PickMe tuktuku.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="band" id="praktiski" style="background:var(--soft)"><div class="wrap">
+<h2>Praktiski</h2>
+<div class="grid2" style="margin-top:22px">
+<div class="box"><h3>Vīza (ETA)</h3><ul>
+<li>Latvijas pilsoņiem kopš 25.05.2026 Šrilankas tūrista ETA ir <b>bez maksas</b> (30 dienas), bet tā jānoformē pirms lidojuma.</li>
+<li>Pieteikties tikai oficiālajā vietnē <b>eta.gov.lk</b>. Citas vietnes prasa ~$50 par to pašu.</li>
+<li>Pasei jābūt derīgai vismaz 6 mēnešus; līdzi atpakaļbiļete.</li>
+<li><b>Dubaija:</b> Latvijas pilsoņiem vīza pie ierašanās bez maksas, tāpēc pārsēšanās laikā var iziet pilsētā.</li>
+</ul></div>
+<div class="box"><h3>Vilciens uz Ellu: svarīgi</h3><ul>
+<li>Pēc ciklona Ditwah (2025. g. novembrī) <b>posms Kandi – Nanu Oja ir slēgts</b>. Valdība sola vilcienus līdz Kandi 2027. gada 1. ceturksnī, bet datuma nav.</li>
+<li>Skaistākais posms <b>Nanu Oja → Ella</b> kursē kopš 20.06.2026. Tāpēc līdz Nanu Ojai braucam ar mašīnu caur tējas kalniem, tad vilciens ~3 h.</li>
+<li>Februārī pārbaudīt: ja līnija no Kandi atvērta, var braukt visu ceļu (~7 h).</li>
+</ul></div>
+<div class="box"><h3>Lietotnes un nauda</h3><ul>
+<li><b>PickMe</b> un <b>Uber</b> (taksi, tuktuki), <b>Google Maps</b> ar lejupielādētām kartēm, <b>WhatsApp</b> (ar to saziņa ar šoferi un viesnīcām).</li>
+<li>SIM karte lidostā: <b>Dialog</b> vai <b>Mobitel</b> tūristu paka, vai eSIM.</li>
+<li>Rūpijas no bankomāta lidostā. Kartes pieņem viesnīcās un restorānos, tuktukiem, tirgiem un ieejām bieži tikai skaidra nauda.</li>
+<li>Dzeramnauda ~10% restorānos, ja nav iekļauta servisa maksa.</li>
+</ul></div>
+<div class="box"><h3>Laiks, tērps, uzmanies</h3><ul>
+<li>Pie okeāna ~31 °C un mitrs; Ellā dienā ~22–25 °C, naktīs ~15 °C. Paņem jaku.</li>
+<li><b>Tempļos</b> pleci un ceļi apsegti, apavus novelk. Nefotografējies ar muguru pret Budas statuju. Budas tetovējumus labāk apsegt.</li>
+<li>Saule ļoti spēcīga (UV 11+): SPF 50 un cepure.</li>
+<li>Viļņi: peldies tikai iezīmētās vietās; Mirisā rietumu galā mierīgāk.</li>
+<li>Tuktuku vadītāji, kas „zina labāku viesnīcu” vai „templis šodien slēgts”, pelna komisijas.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section class="band" id="jaizlemj"><div class="wrap">
+<h2>Vēl jāizlemj</h2>
+<div class="grid2" style="margin-top:22px">
+<div class="box"><ul>
+<li><b>Šoferis</b>: izlemsim uz vietas, ja taksis apniks.</li>
+<li><b>Gaisa balons</b> Sigirijā rītausmā (~$200 / pers.), 5. vai 6. martā – varbūt. Ja nē, Ritigalas meža klosteris džungļos.</li>
+<li><b>Ella:</b> Little Adam's Peak (viegli) vai arī Ella Rock (~4 h kāpiens)?</li>
+</ul></div>
+<div class="box"><ul>
+<li><b>Airbnb Mirisā</b> (11.–15.03, okeāna skats) un Negombo (3.03 un 15.03, pludmalē).</li>
+<li><b>Bagāža:</b> vai flydubai biļetē ir iekļauta nododamā soma (Value tarifs) vai jāpiemaksā.</li>
+<li><b>Makšķerēšana</b> 14. martā: puse dienas jūrā vai tikai pludmale.</li>
+</ul></div>
+</div>
+</div></section>
+
+<style>footer{background:#0b5c63;color:#fff;font-size:14px}</style>
+<footer class="band"><div class="wrap">Šrilanka 2027 · ceļojuma plāns draugiem. Cenas un noteikumi var mainīties; pirms pirkšanas pārbaudi oficiālajās vietnēs.</div></footer>
+
+<script>
+{
+const SLR='https://seatreservation.railway.gov.lk';
+const C=[
+{id:'cels',st:'D',name:'Ceļš un Dubaija',sub:'2.–3. marts · nakts lidojums, 4 h Dubaijā, nakts Negombo pie lidostas (rezervēta iepriekš)',days:[
+{d:2,w:'O',t:'Izlidošana',it:[
+{n:'flydubai FZ1442 Rīga 23:20 → Dubaija 08:10',x:'Tiešais nakts reiss ~7 h. Viena biļete līdz Kolombo, somas nododam līdz galam.',p:'€732 turp-atpakaļ',y:null,bk:'Pirkt tagad: datumiem cena ~€346 zem parastās (3 pers.). Nav iekļauts kopsummā.',s:'flydubai.com → Return · Riga (RIX) → Colombo (CMB) · 2. marts – 16. marts 2027 · 3 Adults · Economy. Izvēlēties FZ1442 + FZ549 turp un FZ580 + FZ1441 atpakaļ; tarifs Value (ar nododamo somu) vai Lite + soma tikai atpakaļceļā.',b:'https://www.google.com/travel/flights?q=Flights%20from%20RIX%20to%20CMB%20on%202027-03-02%20through%202027-03-16%20for%203%20adults&curr=EUR'}]},
+{d:3,w:'T',t:'4 stundas Dubaijā · ierašanās Kolombo',it:[
+{n:'Ārā no lidostas',x:'Latvijas pilsoņiem vīza bez maksas pie ierašanās. Somas paliek lidostā, ja nodotas līdz Kolombo.',y:0},
+{n:'Metro vai taksis uz Vecdubaiju',x:'~15–20 min. Nol karte ~AED 25, taksis ~AED 30–50.',p:'~AED 40',y:3500,q:'Dubai metro red line airport'},
+{n:'Al Fahidi vēsturiskais kvartāls',x:'Šauras ieliņas un vēja torņi.',y:0,q:'Al Fahidi historical neighbourhood Dubai'},
+{n:'Abra pāri Dubaijas līcim',x:'Vecā koka laiva, AED 1.',y:100,q:'Dubai Creek abra boat'},
+{n:'Garšvielu un zelta tirgi',x:'Deira pusē uzreiz pēc abras.',y:0,q:'Dubai spice souk gold souk'},
+{n:'Brokastis Arabian Tea House',x:'Al Fahidi pagalmā.',p:'~AED 60',y:5000,q:'Arabian Tea House Al Fahidi'},
+{n:'~14:00 atpakaļ lidostā',x:'Terminālis norādīts iekāpšanas kartē; flydubai var lidot no cita termināļa nekā ielidojām.',y:0},
+{n:'flydubai FZ549 Dubaija 16:00 → Kolombo 22:00',x:'~4,5 h.',y:null},
+{n:'Taksis Kolombo lidosta → Negombo',x:'~20 min. Bankomāts un SIM karte lidostā.',y:1200},
+{n:'Nakts Negombo pludmalē (Airbnb)',x:'Rezervēt iepriekš; pajautāt saimniekam par vēlo ierašanos ~22:30. Nav iekļauts kopsummā.',y:null,bk:'Rezervēt decembrī–janvārī',s:'Airbnb: Negombo, Sri Lanka · 3.–4. marts · 3 viesi · filtri: Self check-in vai saimnieks pieejams vēlu, Air conditioning, 2+ gultas. Tuvu lidostai (līdz 25 min).',b:'https://www.airbnb.com/s/Negombo--Sri-Lanka/homes?checkin=2027-03-03&checkout=2027-03-04&adults=3',q:'Negombo beach villa'}]}]},
+{id:'sigirija',st:'S',name:'Sigirija un Kultūras trijstūris',sub:'4.–7. marts · 3 naktis · Airbnb Sigirijas ciemā, atrodam pa ceļam',days:[
+{d:4,w:'C',t:'Uz Sigiriju · mantas Airbnb · alu templis · saulriets',it:[
+{n:'Airbnb Sigirijā (3 naktis)',x:'Rezervēt 1–2 dienas iepriekš. Nav iekļauts kopsummā.',y:null,s:'Airbnb: Sigiriya, Sri Lanka · 4.–7. marts · 3 viesi · filtri: Air conditioning, Breakfast. Labāk ciemā pie Pidurangalas ceļa.',b:'https://www.airbnb.com/s/Sigiriya--Sri-Lanka/homes?checkin=2027-03-04&checkout=2027-03-07&adults=3'},
+{n:'8:00 taksis Negombo → Sigirija',x:'~4 h, PickMe vai norunāts taksis. ~12:00 mantas Airbnb, pusdienas.',p:'~LKR 20 000 / mašīna',y:6700},
+{n:'Tuktuks uz Dambullu un atpakaļ',x:'25 min katrā virzienā, gaida pie tempļa.',y:1000},
+{n:'Dambullas alu templis',x:'Pēcpusdienā. Piecas alas ar 150+ Budas statujām un 2000 gadus veciem griestu zīmējumiem. Apavus atstāj pie ieejas.',p:'LKR 3 000',y:3000,q:'Dambulla cave temple interior',bk:'Pie vārtiem'},
+{n:'Pidurangala klints saulrietā',x:'Kāpiens ~30 min, pēdējais gabals pa akmeņiem. No augšas skats tieši uz Sigirijas klinti.',p:'~LKR 1 500 + tuktuks',y:1900,q:'Pidurangala rock view Sigiriya sunset'},
+{n:'Rīsi ar kariju vietējā mājā',x:'10–15 mazas bļodiņas: dāla, jakfrūts, papadams, sambols.',y:2500,q:'Sri Lankan rice and curry spread'},
+{n:'Pārējais ēdiens',x:'',y:2500}]},
+{d:5,w:'Pk',t:'Sigirijas klints · ziloņu safari',it:[
+{n:'7:00 Sigirijas klints',x:'1 200 pakāpieni; freskas, Lauvas kājas, pils drupas augšā. Ej atvēršanā, līdz 10:00 kļūst karsti un daudz cilvēku.',p:'$36',y:11000,q:'Sigiriya rock fortress lion paws',bk:'Pie kases vai iepriekš',s:'ccf.gov.lk → Heritage Site Tickets → Sigiriya · 5. marts 2027 · Foreign Adult × 3',b:'https://ccf.gov.lk/vsl/tickets'},
+{n:'Tuktuki pa ciemu',x:'',y:700},
+{n:'Ziloņu safari pēcpusdienā',x:'Minerija, Kaudulla vai Eco Park: džipa vadītāji zina, kur ziloņi tajā dienā. Džips paņem no Airbnb. ~LKR 15 000 / mašīna + ieeja.',p:'~LKR 14 000',y:14000,q:'Minneriya elephant gathering jeep',bk:'Caur saimnieku dienu iepriekš'},
+{n:'Ēdiens',x:'',y:5000}]},
+{d:6,w:'S',t:'Polonnaruva ar velosipēdu · ciemata kulinārija',it:[
+{n:'Taksis uz Polonnaruvu un atpakaļ',x:'~1 h katrā virzienā, gaida.',p:'~LKR 10 000 / mašīna',y:3300},
+{n:'Polonnaruvas senā pilsēta',x:'Ar velosipēdu starp karaļa pils drupām un Gal Vihara akmenī kaltajiem Budām. Agri no rīta.',p:'$30 + velo',y:10000,q:'Gal Vihara Polonnaruwa',bk:'Pie vārtiem'},
+{n:'Kulinārijas kurss ciematā',x:'Gatavo ar māla podiem uz uguns, pēc tam ēd paši.',y:5000,q:'Sigiriya village cooking class clay pot',bk:'Dienu iepriekš'},
+{n:'Pārējais ēdiens',x:'',y:3000}]}],
+extra:[{n:'Varbūt: gaisa balons rītausmā (5. vai 6. martā)',x:'Vēl nav izlemts. Pāri džungļiem un ezeriem ar Sigirijas klinti fonā, ~1 h gaisā, izbraukšana ~5:30. Lido tikai labos laikapstākļos; ja atceļ, nauda atpakaļ.',p:'~$200',y:null,s:'GetYourGuide: „Sigiriya hot air balloon” · 5. vai 6. marts · 3 pers.',q:'Sigiriya hot air balloon sunrise',b:'https://www.getyourguide.com/s/?q=Sigiriya%20hot%20air%20balloon&date_from=2027-03-05'},
+{n:'Ja balonu neņemam: Ritigalas meža klosteris (6. marta rīts)',x:'2000 gadus vecas klostera drupas dziļi džungļos: akmens celiņi, tilti un meditācijas platformas starp milzu kokiem. Tūristu gandrīz nav. ~1 h no Sigirijas; pēc tam pēcpusdienā Polonnaruva vai atpūta.',p:'~$10 + taksis ~LKR 9 000 / mašīna',y:null,s:'Taksis vai PickMe no Sigirijas uz „Ritigala Forest Monastery”, gaida ~2 h. Ieeja pie vārtiem. Ērti apavi, ūdens.',q:'Ritigala forest monastery ruins'}]},
+{id:'kandi',st:'K',name:'Kandi',sub:'7.–9. marts · 2 naktis · Airbnb pie ezera vai kalnā ar skatu uz pilsētu',days:[
+{d:7,w:'Sv',t:'Uz Kandi · mantas Airbnb · deju šovs · Zoba templis',it:[
+{n:'Airbnb Kandi (2 naktis)',x:'Rezervēt 1–2 dienas iepriekš. Nav iekļauts kopsummā.',y:null,s:'Airbnb: Kandy, Sri Lanka · 7.–9. marts · 3 viesi · filtri: Air conditioning, Free parking. Tuvu Kandi ezeram vai ar skatu kalnā (bet ne augstu kalnā – stāvi ceļi).',b:'https://www.airbnb.com/s/Kandy--Sri-Lanka/homes?checkin=2027-03-07&checkout=2027-03-09&adults=3'},
+{n:'9:00 taksis Sigirija → Kandi',x:'~3 h, pusdienlaikā mantas Airbnb.',p:'~LKR 12 000 / mašīna',y:4000},
+{n:'Garšvielu dārzs Matalē (pa ceļam)',x:'Īsa pietura, mantas mašīnā. Kanēlis, kardamons, vaniļa uz kokiem. Ieeja bez maksas, bet produktus mēģinās pārdot dārgi.',y:0,q:'Matale spice garden Sri Lanka'},
+{n:'Kandi kultūras deju šovs, ~17:00',x:'Bungas, maskas un staigāšana pa uguni.',p:'~LKR 2 000',y:2000,q:'Kandy cultural dance show fire walking'},
+{n:'Budas Zoba templis, vakara puja ~18:30',x:'Bungas un ziedi, svētnīca ar Budas zobu. Balts apģērbs un apsegti ceļi.',p:'~LKR 2 500',y:2500,q:'Temple of the Tooth Kandy evening puja',bk:'Pie ieejas'},
+{n:'Ēdiens',x:'',y:4000}]},
+{d:8,w:'P',t:'Botāniskais dārzs · pilsēta',it:[
+{n:'Peradenijas karaliskais botāniskais dārzs',x:'Milzu fikuss, orhideju māja, sikspārņu kolonija kokos.',p:'~LKR 3 000',y:3000,q:'Peradeniya botanical garden giant fig tree'},
+{n:'Tuktuks pa pilsētu',x:'Dalām uz trim.',y:1000},
+{n:'Kandi tirgus un ezers',x:'Augļi, garšvielas, tējas; pastaiga ap ezeru.',y:0,q:'Kandy central market'},
+{n:'Bahiravakandas Buda saulrietā',x:'Balta statuja kalnā ar skatu pāri pilsētai.',p:'~LKR 500',y:500,q:'Bahirawakanda Buddha Kandy view'},
+{n:'Ēdiens',x:'',y:4000}]}]},
+{id:'ella',st:'E',name:'Tējas kalni un Ella',sub:'9.–11. marts · 2 naktis · Airbnb Ellā ar skatu uz Ella Gap',days:[
+{d:9,w:'O',t:'Tējas kalni · vilciens uz Ellu',it:[
+{n:'Airbnb Ellā (2 naktis)',x:'Rezervēt 1–2 dienas iepriekš. Nav iekļauts kopsummā.',y:null,s:'Airbnb: Ella, Sri Lanka · 9.–11. marts · 3 viesi · filtri: Hot water, View (Ella Gap). Pa kājām līdz Ellas centram vai stacijai.',b:'https://www.airbnb.com/s/Ella--Sri-Lanka/homes?checkin=2027-03-09&checkout=2027-03-11&adults=3'},
+{n:'8:00 taksis Kandi → Nanu Oja',x:'~3 h caur tējas plantācijām, ar pieturām. Variants: par ~LKR 8 000 vairāk taksis aizved mantas tālāk uz Ellas Airbnb, un vilcienā braucat bez somām.',p:'~LKR 13 000 / mašīna',y:4300},
+{n:'Rambodas ūdenskritums',x:'Pietura pa ceļam.',y:0,q:'Ramboda falls Sri Lanka'},
+{n:'Tējas fabrika ar degustāciju',x:'Piemēram Damro vai Blue Field: redz, kā tēju vīta, žāvē un šķiro.',y:0,q:'tea factory Nuwara Eliya tour'},
+{n:'Vilciens Nanu Oja → Ella, ~3 h',x:'Slavenais posms: tējas kalni, tuneļi, Demodaras cilpa. Sēdi labajā pusē uz Ellu. Pēcpusdienas vilciens, ierašanās pirms saulrieta. Ja somas līdzi: rezervētās vietās virs sēdekļiem ir plaukti.',p:'~LKR 2 000',y:2000,q:'Nanu Oya Ella train tea plantations',bk:'Rezervētās vietas atveras 30 dienas iepriekš → 7. februārī',s:'seatreservation.railway.gov.lk → From: Nanu Oya · To: Ella · 9. marts 2027 · 3 pasažieri · pēcpusdienas vilciens (~13:00–15:00) · 2nd Class Reserved vai Observation Saloon. Pase vajadzīga katram.',b:SLR},
+{n:'Ēdiens',x:'',y:4000}]},
+{d:10,w:'T',t:'Little Adam\'s Peak · Deviņu arku tilts',it:[
+{n:'Little Adam\'s Peak saullēktā',x:'Viegls kāpiens ~45 min, skats uz Ella Gap ielejā.',y:0,q:'Little Adams Peak Ella sunrise'},
+{n:'Deviņu arku tilts',x:'Pagaidi vilcienu (~9:30 un pēcpusdienā; grafiku pajautā viesnīcā). Kafejnīca kalnā virs tilta.',y:0,q:'Nine Arch Bridge Ella train'},
+{n:'Ravanas ūdenskritums',x:'',y:0,q:'Ravana falls Ella'},
+{n:'Tuktuki pa dienu',x:'',y:1500},
+{n:'Ēdiens',x:'',y:4500}]}],
+extra:{n:'Pēc izvēles: Flying Ravana trosīte',x:'Gara trose pāri tējas laukiem.',p:'~$40',y:null,q:'Flying Ravana zipline Ella'}},
+{id:'mirisa',st:'M',sea:1,name:'Mirisa pie okeāna',sub:'11.–15. marts · 4 naktis · Airbnb ar okeāna skatu, pa kājām līdz pludmalei (rezervēt iepriekš)',days:[
+{d:11,w:'C',t:'Udavalaves safari · uz okeānu',it:[
+{n:'Airbnb Mirisā (4 naktis)',x:'Rezervēt iepriekš. Nav iekļauts kopsummā.',y:null,bk:'Rezervēt decembrī–janvārī',s:'Airbnb: Mirissa, Sri Lanka · 11.–15. marts · 3 viesi · filtri: Beachfront vai Ocean view, Air conditioning, Wifi. Rietumu galā (pie Turtle Beach / Parrot Rock) mierīgāk.',b:'https://www.airbnb.com/s/Mirissa--Sri-Lanka/homes?checkin=2027-03-11&checkout=2027-03-15&adults=3'},
+{n:'Taksis visai dienai: Ella → Udavalave → Mirisa',x:'Ella 6:00 → Udavalave ~2,5 h → Mirisa ~2,5 h. Viens taksis uz visu dienu: safari laikā gaida pie parka ar mantām aizslēgtā mašīnā.',p:'~LKR 30 000 / mašīna',y:10000},
+{n:'Udavalaves nacionālais parks',x:'Ziloņi garantēti: bari pie ūdens, arī ūdens bifeļi, krokodili, ērgļi. ~3 h džipā.',p:'~LKR 14 000',y:14000,q:'Udawalawe national park elephants jeep',bk:'Džips pie parka vārtiem vai caur šoferi'},
+{n:'Ziloņu bērnu nams (Elephant Transit Home)',x:'Barošana ~12:00 – mazuļi, kurus vēlāk atlaiž savvaļā.',p:'~LKR 2 500',y:2500,q:'Elephant Transit Home Udawalawe feeding'},
+{n:'Ierašanās Mirisā ~16:00, mantas Airbnb, saulriets',x:'',y:0,q:'Mirissa beach sunset'},
+{n:'Ēdiens',x:'',y:4500}]},
+{d:12,w:'Pk',t:'Dzimšanas diena: bruņurupuči · spa · katamarāns saulrietā',it:[
+{n:'Dzimšanas dienas brokastis',x:'Kūku un ziedus pajautāt Airbnb saimniekam iepriekš (bieži piekrīt par nelielu samaksu) vai pasūtīt kafejnīcā.',y:2000},
+{n:'Snorkelēšana ar bruņurupučiem',x:'Turtle Beach Mirisas rietumu galā; maskas noma. Bruņurupučus nebaro un neaiztiek.',y:1000,q:'Mirissa turtle beach snorkeling'},
+{n:'Ajūrvēdas masāža vai spa',x:'',p:'~LKR 10 000',y:10000,q:'ayurvedic spa Mirissa'},
+{n:'Privāts katamarāns saulrietā',x:'Tikai mūsu kompānija: peldēšana, mūzika, dzērieni, saulriets jūrā. ~€200–300 par laivu.',p:'~€85 / pers.',y:29000,q:'Mirissa private catamaran sunset',bk:'Rezervēt februārī',s:'GetYourGuide: „Mirissa private catamaran sunset” · 12. marts 2027 · 3 pers. · izvēlēties Private tour, sākums ~16:30.',b:'https://www.getyourguide.com/s/?q=Mirissa%20private%20catamaran%20sunset&date_from=2027-03-12'},
+{n:'Dzimšanas dienas vakariņas',x:'Svaigas zivis vai omārs restorānā pie ūdens; galdiņu rezervēt.',y:10000}]},
+{d:13,w:'S',t:'Vaļi · Galles forts',it:[
+{n:'6:30 vaļu vērošana',x:'Marts ir viens no labākajiem mēnešiem zilajiem vaļiem. Jūrā ~4–5 h; ja viegli paliek slikti, iepriekš tablete.',p:'~$50',y:16000,q:'blue whale Mirissa whale watching',bk:'Rezervēt dažas dienas iepriekš',s:'GetYourGuide: „Mirissa whale watching” · 13. marts 2027 · 3 pers. · filtrs: reitings 4,5+, kompānijas ar ievērotiem noteikumiem (nedzenā vaļus).',b:'https://www.getyourguide.com/s/?q=Mirissa%20whale%20watching&date_from=2027-03-13'},
+{n:'Galles forts pēcpusdienā',x:'Holandiešu forts uz zemesraga: bākas, baznīcas, kafejnīcas, saulriets uz mūriem.',y:0,q:'Galle Fort lighthouse sunset walls'},
+{n:'Tuktuks / taksis turp-atpakaļ',x:'~45 min katrā virzienā, dalām.',y:2500},
+{n:'Ēdiens',x:'',y:6000}]},
+{d:14,w:'Sv',t:'Brīva pludmales diena',it:[
+{n:'Pēc izvēles: makšķerēšana atklātā jūrā',x:'Puse dienas laivā no Mirisas ostas: tuncis, makrele, dorado. ~LKR 70 000–90 000 par laivu, dalām.',p:'~LKR 25 000',y:25000,q:'Mirissa deep sea fishing boat',bk:'Dienu iepriekš ostā vai caur saimnieku',s:'GetYourGuide vai FishingBooker: „Mirissa deep sea fishing” · 14. marts · half day, private boat.',b:'https://www.getyourguide.com/s/?q=Mirissa%20deep%20sea%20fishing&date_from=2027-03-14'},
+{n:'Coconut Tree Hill un Papagaiļu klints',x:'Palmu kalns virs jūras un klints, uz kuru var uzkāpt bēguma laikā.',y:0,q:'Coconut Tree Hill Mirissa'},
+{n:'Pludmale, peldēšana, atpūta',x:'',y:0},
+{n:'Vakariņas pie okeāna',x:'',y:8000}]}]},
+{id:'majup',st:'N',name:'Negombo un mājup',sub:'15.–16. marts · 1 nakts Airbnb pludmalē 20 min no lidostas (rezervēta iepriekš)',days:[
+{d:15,w:'P',t:'Uz Negombo · pēcpusdiena pludmalē',it:[
+{n:'~9:30 taksis Mirisa → Negombo pa ātrgaitas ceļu',x:'~3 h, ~13:00 mantas Airbnb. Ceļa nodevas iekļautas.',p:'~LKR 30 000 / mašīna',y:10000},
+{n:'Pēcpusdiena Negombo pludmalē',x:'',y:0},
+{n:'Saulriets un vakariņas pludmalē',x:'Jūras veltes Negombo pludmalē; somu pakošana.',y:6000,q:'Negombo beach sunset seafood'},
+{n:'Nakts Negombo pludmalē (Airbnb)',x:'Rezervēt iepriekš. Nav iekļauts kopsummā.',y:null,bk:'Rezervēt decembrī–janvārī',s:'Airbnb: Negombo, Sri Lanka · 15.–16. marts · 3 viesi · filtri: Beachfront, Air conditioning. Līdz lidostai ≤25 min (lidojums 09:15).',b:'https://www.airbnb.com/s/Negombo--Sri-Lanka/homes?checkin=2027-03-15&checkout=2027-03-16&adults=3'}]},
+{d:16,w:'O',t:'Lidojums mājup',it:[
+{n:'~6:30 taksis uz lidostu',x:'~20 min.',y:1000},
+{n:'flydubai FZ580 Kolombo 09:15 → Dubaija 12:50',x:'',y:null},
+{n:'flydubai FZ1441 Dubaija 16:45 → Rīga 22:20',x:'Pārsēšanās ~4 h, lidostā.',y:null},
+{n:'Brokastis un pusdienas pa ceļam',x:'',y:4000}]}]}];
+
+const CAL=[
+['Tagad (decembris)','Lidojumi flydubai 2.–16.03, 3 cilvēki vienā rezervācijā; pārbaudīt somu tarifā'],
+['Decembris–janvāris','Airbnb: Negombo 3.03, Mirisa 11.–15.03 (okeāna skats), Negombo 15.03 (pludmalē)'],
+['Martā uz vietas','Pārējie Airbnb 1–2 dienas iepriekš. Šoferi var noīrēt uz vietas, ja taksis apniks'],
+['Februāra sākums','ETA vīza bez maksas, tikai eta.gov.lk (katram atsevišķi)'],
+['7. februāris','Vilciena vietas Nanu Oja → Ella (9.03). Pārbaudīt, vai līnija no Kandi atvērta'],
+['Februāris','Privāts katamarāns 12.03, vaļu vērošana 13.03'],
+['Februāris','Varbūt: gaisa balons Sigirijā (ja nē – Ritigala uz vietas, rezervēt nevajag). Pēc izvēles: makšķerēšanas laiva 14.03'],
+['Mēnesi pirms','Pajautāt Mirisas Airbnb saimniekam par kūku un ziediem 12.03'],
+['Ierašanās vakarā','Rūpijas no bankomāta un SIM karte Kolombo lidostā']];
+
+const TR=[
+['Negombo → Sigirija (4.03)',20000],['Tuktuki un Polonnaruva (4.–6.03)',16000],['Sigirija → Kandi (7.03)',12000],['Kandi → Nanu Oja (9.03)',13000],['Ella → Udavalave → Mirisa (11.03)',30000]];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let R=340;
+const fmt=n=>Math.round(n).toLocaleString('lv-LV');
+const eur=y=>'€'+fmt(y/R);
+const gimg=q=>'https://www.google.com/search?tbm=isch&q='+encodeURIComponent(q);
+const sumDay=d=>d.it.reduce((a,i)=>a+(i.y||0),0);
+const sumCity=c=>c.days.reduce((a,d)=>a+sumDay(d),0);
+const price=i=>i.y===0&&!i.p?'Bezmaksas':(i.p?esc(i.p)+(i.y?'<small>~LKR '+fmt(i.y)+' · '+eur(i.y)+'</small>':''):'LKR '+fmt(i.y)+'<small>'+eur(i.y)+'</small>');
+const item=i=>`<div class="it"><div><div class="n">${esc(i.n)}</div>${i.x?`<p class="x">${esc(i.x)}</p>`:''}${i.bk?`<span class="bk">Rezervācija: ${esc(i.bk)}</span>`:''}${i.s?`<p class="sr"><b>Meklēt:</b> ${esc(i.s)}</p>`:''}${i.q||i.b?`<div class="lk">${i.q?`<a href="${gimg(i.q)}" target="_blank" rel="noopener">Foto ↗</a>`:''}${i.b?`<a class="buy" href="${esc(i.b)}" target="_blank" rel="noopener">Rezervēt ↗</a>`:''}</div>`:''}</div><div class="p">${i.y==null?(i.p?esc(i.p):''):price(i)}</div></div>`;
+function render(){
+document.getElementById('cities').innerHTML=C.map(c=>{const s=sumCity(c);return `<section class="band city" id="${c.id}"><div class="wrap">
+<div class="chead"><div class="t"><div class="stamp${c.sea?' sea':''}" aria-hidden="true">${c.st}</div><div><h2>${esc(c.name)}</h2><p>${esc(c.sub)}</p></div></div>
+<div class="ctotal">~${eur(s)}<small>kopā vienam cilvēkam · LKR ${fmt(s)}</small></div></div>
+${c.days.map(d=>{const t=sumDay(d);return `<div class="day"><div class="dd"><b>${d.d}</b><span>marts · ${esc(d.w)}</span></div><div><div class="dtop"><h3>${esc(d.t)}</h3>${t?`<span class="dsum">~${eur(t)}</span>`:''}</div>${d.it.map(item).join('')}</div></div>`}).join('')}
+${c.extra?`<div class="day"><div class="dd"><span>papildus</span></div><div>${[].concat(c.extra).map(item).join('')}</div></div>`:''}
+</div></section>`}).join('');
+const tot=C.reduce((a,c)=>a+sumCity(c),0),mx=Math.max(...C.map(sumCity));
+document.getElementById('kTotal').textContent='~'+eur(tot);
+document.getElementById('bars').innerHTML=C.map(c=>{const s=sumCity(c);return `<div class="bar"><span>${esc(c.name.split(' ')[0])}</span><i style="width:${(s/mx*100).toFixed(1)}%"></i><b>${eur(s)}</b></div>`}).join('');
+document.getElementById('btab').innerHTML='<thead><tr><th>Datums</th><th>Vieta</th><th>Diena</th><th class="r">Rūpijas</th><th class="r">Eiro</th></tr></thead><tbody>'+C.flatMap(c=>c.days.map(d=>`<tr><td>${d.d}. marts (${esc(d.w)})</td><td>${esc(c.name)}</td><td>${esc(d.t)}</td><td class="r">LKR ${fmt(sumDay(d))}</td><td class="r">${eur(sumDay(d))}</td></tr>`)).join('')+`<tr><td></td><td></td><td><b>Kopā vienam cilvēkam</b></td><td class="r"><b>LKR ${fmt(tot)}</b></td><td class="r"><b>${eur(tot)}</b></td></tr></tbody>`;
+const drv=8*(24000+2500),tx=TR.reduce((a,r)=>a+r[1],0);
+document.getElementById('vs').innerHTML='<div class="row h"><span>Posms</span><span>Taksis (budžetā)</span><span>Šoferis</span></div>'+TR.map(r=>`<div class="row"><span>${esc(r[0])}</span><b>~${eur(r[1])}</b><b>iekļauts</b></div>`).join('')+`<div class="row tot"><span><b>Kopā par mašīnu (4.–11.03)</b></span><b>~${eur(tx)}</b><b>~${eur(drv)}</b></div><div class="row"><span>Vienam no trim</span><b>~${eur(tx/3)}</b><b>~${eur(drv/3)}</b></div>`;
+}
+let done={};try{done=JSON.parse(localStorage.getItem('lk27done')||'{}')}catch(e){}
+function renderCal(){document.getElementById('cal').innerHTML='<ul>'+CAL.map((r,i)=>`<li class="${done[i]?'done':''}"><input type="checkbox" id="c${i}" ${done[i]?'checked':''} aria-label="Izdarīts: ${esc(r[1])}"><label for="c${i}"><span class="w">${esc(r[0])}</span><br>${esc(r[1])}</label></li>`).join('')+'</ul>'}
+document.getElementById('cal').addEventListener('change',e=>{const i=e.target.id.slice(1);done[i]=e.target.checked;try{localStorage.setItem('lk27done',JSON.stringify(done))}catch(x){}renderCal()});
+document.getElementById('rate').addEventListener('input',e=>{const v=parseFloat(e.target.value);if(v>=250&&v<=450){R=v;render()}});
+render();renderCal();
+}
+</script>
+</body>
+</html>
