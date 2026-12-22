@@ -43,10 +43,16 @@ h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size
 .map{width:100%;max-width:520px;height:auto;display:block;margin:0 auto}
 .note{font-size:13px;opacity:.9;margin-top:14px}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.map{max-width:420px}}
+.cd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:0 0 22px}
+.cd .l{font-size:15px;font-weight:600;opacity:.9;flex-basis:100%}
+.cd .u{display:flex;align-items:baseline;gap:4px}
+.cd .u b{font-size:clamp(32px,5vw,48px);font-weight:800;font-stretch:112%;line-height:1;font-variant-numeric:tabular-nums;color:#f2a531}
+.cd .u span{font-size:14px;opacity:.9}
 </style>
 <header class="band hero" id="sakums">
 <div class="wrap">
 <div>
+<div class="cd" id="cd" aria-live="off"><span class="l" id="cdL">Līdz izlidošanai (2. marts, 23:20, Rīga)</span><div class="u"><b id="cdD">–</b><span>dienas</span></div><div class="u"><b id="cdH">–</b><span>st.</span></div><div class="u"><b id="cdM">–</b><span>min.</span></div><div class="u"><b id="cdS">–</b><span>sek.</span></div></div>
 <h1>Šrilanka 2027: 18 dienas no klinšu cietokšņa līdz okeānam</h1>
 <p class="lead">2.–19. marts. Pāris stundas Dubaijā, Sigirijas klints, ziloņi, vilciens caur tējas kalniem, vaļi, bruņurupuči un septiņas naktis pie Indijas okeāna.</p>
 <div class="kpis">
@@ -417,6 +423,17 @@ function renderCal(){document.getElementById('cal').innerHTML='<ul>'+CAL.map((r,
 document.getElementById('cal').addEventListener('change',e=>{const i=e.target.id.slice(1);done[i]=e.target.checked;try{localStorage.setItem('lk27done',JSON.stringify(done))}catch(x){}renderCal()});
 document.getElementById('rate').addEventListener('input',e=>{const v=parseFloat(e.target.value);if(v>=250&&v<=450){R=v;render()}});
 render();renderCal();
+const DEP=Date.parse('2027-03-02T23:20:00+02:00'),RET=Date.parse('2027-03-19T22:20:00+02:00');
+const cdEl=document.getElementById('cd'),cdL=document.getElementById('cdL'),pad=n=>String(n).padStart(2,'0');
+function tick(){const now=Date.now();
+if(now>=RET){cdL.textContent='Šrilanka 2027 – esam mājās!';cdEl.querySelectorAll('.u').forEach(e=>e.hidden=true);return}
+const ahead=now<DEP,t=Math.max(0,(ahead?DEP:RET)-now);
+cdL.textContent=ahead?'Līdz izlidošanai (2. marts, 23:20, Rīga)':'Esam ceļā! Līdz mājupceļam (19. marts, 22:20, Rīga)';
+document.getElementById('cdD').textContent=Math.floor(t/864e5);
+document.getElementById('cdH').textContent=pad(Math.floor(t/36e5)%24);
+document.getElementById('cdM').textContent=pad(Math.floor(t/6e4)%60);
+document.getElementById('cdS').textContent=pad(Math.floor(t/1e3)%60)}
+tick();setInterval(tick,1000);
 }
 </script>
 </body>
